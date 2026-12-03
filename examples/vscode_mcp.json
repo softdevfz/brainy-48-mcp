@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "brainy-48": {
+      "type": "http",
+      "url": "https://48.brainy.ae/mcp"
+    }
+  }
+}

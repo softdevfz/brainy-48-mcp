@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "brainy-48": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://48.brainy.ae/mcp"
+      ]
+    }
+  }
+}
